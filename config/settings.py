@@ -69,7 +69,7 @@ DATABASES = {
         'NAME': os.getenv('POSTGRES_DB'),
         'USER': os.getenv('POSTGRES_USER'),
         'PASSWORD': os.getenv('POSTGRES_PASSWORD'),
-        'HOST': os.getenv('HOST'),
+        'HOST': os.getenv('POSTGRES_HOST') or os.getenv('HOST', 'localhost'),
         'PORT': os.getenv('POSTGRES_PORT'),
     }
 }
