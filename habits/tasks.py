@@ -33,8 +33,8 @@ def send_habit_reminders() -> int:
     sent_count = 0
     for habit in habits:
         if (
-            habit.last_reminded_at is not None
-            and (today - habit.last_reminded_at).days < habit.periodicity
+                habit.last_reminded_at is not None
+                and (today - habit.last_reminded_at).days < habit.periodicity
         ):
             continue
 
